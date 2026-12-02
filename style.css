@@ -26,6 +26,17 @@ body {
   letter-spacing: 0.03em;
 }
 
+.product-render {
+  width: 100%;
+  max-width: 420px;
+  max-height: 460px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
 /* Navigation */
 .navbar {
   display: flex;

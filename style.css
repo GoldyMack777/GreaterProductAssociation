@@ -36,6 +36,17 @@ body {
   margin: 0 auto;
   border-radius: 8px;
 }
+.product-gallery {
+  display: flex;
+  gap: 12px
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.product-gallery .product-render {
+  flex: 1 1 200px;
+  max-width: 100%;
+}
 
 /* Navigation */
 .navbar {
